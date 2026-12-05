@@ -1,0 +1,20 @@
+{
+  "name": "xdg_base_dirs",
+  "package": "xdg-base-dirs",
+  "version": "1.0.0",
+  "title": "مكتبة xdg_base_dirs — مكتبة xdg_base_dirs للغة APL للغة APL",
+  "description": "مكتبة xdg_base_dirs للغة APL. كلمات عربية للغة APL تلف حزمة xdg_base_dirs.",
+  "entry": "xdg_base_dirs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xdg-base-dirs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xdg_base_dirs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xdg_base_dirs"
+}
